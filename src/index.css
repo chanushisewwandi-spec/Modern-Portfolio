@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #b62641;
+  --color-dark: #1d1d1d;
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+
+} 
+@variant dark (&:where(.dark, .dark *));
+
+html{
+  scroll-behavior: smooth; /* Home click kalama home section ekata scroll wenava */
+}
